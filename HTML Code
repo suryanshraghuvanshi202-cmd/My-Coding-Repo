@@ -1,0 +1,32 @@
+<html>
+    <head>
+    	<title>Online Student Registration form</title>
+	</head>
+	<body>
+		<h3>Online Form for student</h3>
+		<label>Student name</label>
+		<input type="text">
+		<br><br>
+		<label>Student class</label>
+		<input type="text">
+		<br><br>
+		<label>Student passout year</label>
+		<input type="text">
+		<br><br>
+		<label>birthdate</label>
+		<input type="date">
+		<br><br>
+		<label>Student age</label>
+		<input type="number">
+		<br><br>
+		<label>male</label>
+		<input type="radio" name="gender">
+		<label>female</label>
+		<input type="radio" name="gender">
+		<label>other</label>
+		<input type="radio" name="gender">
+		<br><br>
+		<input type="submit" value="register">
+		<input type="reset" value="cancel">
+	</body>
+</html>
